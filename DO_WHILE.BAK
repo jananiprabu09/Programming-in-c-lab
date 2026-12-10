@@ -1,0 +1,59 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+int a,b;
+char choice;
+clrscr();
+do
+{
+printf("Enter the two number:");
+scanf("%d%d",&a,&b);
+printf("Sum :%d\n",a+b);
+//printf("If you want to add another two number(y/n) :");
+//scanf("%c",&choice);
+}
+while(0);
+getch();
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
