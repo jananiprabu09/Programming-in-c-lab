@@ -1,0 +1,44 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+int i,j,m,n,c;
+printf("Enter the number :");
+scanf("%d%d",&m,&n);
+for(i=1;i<=m;i++)
+for(j=1;j<=n;j++)
+scanf("%d%d%d",&c[i][j]);
+getch();
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
