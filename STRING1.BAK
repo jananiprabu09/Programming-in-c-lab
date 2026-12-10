@@ -1,0 +1,43 @@
+#include<stdio.h>
+#include<string.h>
+#include<conio.h>
+void main()
+{
+char s1[10]="Hellow";
+char s2[10]="world";
+clrscr();
+strncat(s1,s2,2);
+printf("Concatenation using strncat :%s",s1);
+getch();
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
