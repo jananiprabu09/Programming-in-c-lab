@@ -1,0 +1,57 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+int matrix1[4][4],matrix2[4][4],r[4][4],row,column,i,j,k;
+printf("enter the number :");
+scanf("%d%d",&row,&column);
+for(i=0;i<row;i++)
+{
+	for(j=0;j<column;j++)
+	{
+			r[i][j]=0;
+			for(k=0;k<r;k++)
+			r[i][j]=r[i][j]+(matrix1[i][k]*matrix2[k][j]);
+	}
+}
+printf("Resulting matrix is :\n");
+for(i=0;i<row;i++)
+	{
+	  for(j=0;j<column;j++)
+	    {
+	      printf("%d\t",r[i][j]);
+	    }
+	     printf("\n");
+	}
+getch();
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
