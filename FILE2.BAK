@@ -1,0 +1,16 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+int n;
+FILE*fptr;
+if((fptr=fopen("C:\\program.txt","r"))==NULL)
+{
+printf("ERROR! opening file");
+exit(1);
+}
+fscanf(fptr,"%d",&n);
+printf("Value of n=%d",n);
+fclose(fptr);
+getch();
+}
