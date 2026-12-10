@@ -1,0 +1,58 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+char n;
+int a;
+char*cityPtr[a]={
+//"Chennai","Trichy","coimbatore","New  delhi"};
+printf("Enter the value for n:");
+scanf("%d",&a);
+printf("Enter the
+
+int r,c;
+for(r=0;r<4;r++)
+{
+c=0;
+while(*(cityPtr[r]+c)!='\0')
+{
+printf("%c",*(cityPtr[r]+c));
+c++;
+}
+printf("\n");
+}
+getch();
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
