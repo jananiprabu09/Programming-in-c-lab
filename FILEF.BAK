@@ -1,0 +1,34 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+clrscr();
+int n;
+FILE*fptr;
+fptr=fopen("C:\\program.txt","w");
+printf("Enter n :");
+scanf("%d",&n);
+fprintf(fptr,"%d",n);
+fclose(fptr);
+getch();
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
